@@ -354,6 +354,17 @@ p{margin:0 0 14px;max-width:64ch}
             <ul class="chips"><li class="cu">S7-1500</li><li>S7-GRAPH</li><li>SCL</li><li>WinCC</li><li>OPC UA</li><li>Streamlit</li></ul>
             <span class="more">Open project page &rarr;</span>
           </a>
+          <div class="card">
+            <div class="top2"><h3>Digital Twin for Virtual Commissioning</h3><span class="st">Nov 2026</span></div>
+            <p class="lab" style="margin-bottom:8px">MuJoCo &middot; Modbus TCP &middot; Structured Text</p>
+            <ul class="ul">
+              <li>A physics twin of the three-station production cell: parts are free rigid bodies moved by friction-limited belts, force-limited pneumatic cylinders, a vacuum gripper and ray-cast photo-eyes.</li>
+              <li>The cell&rsquo;s real PLC program (Structured Text, 10 ms scan) drives the twin over Modbus TCP against the shared 44-signal I/O list, the same way it would drive remote I/O.</li>
+              <li>A commissioning suite runs PLC scan and physics in lockstep at ~5&times; real time: production, jams, dual-channel E-stop at three points of the cycle, guard-door access, contactor feedback and comms-loss watchdog. <strong>37 / 37</strong> pass on the current program.</li>
+              <li>Found plant-side issues before any hardware existed, e.g. a stop blade that lifted the part on restart (fixed with a rounded tip) and a pick-and-place axis that must hold on a closed-centre valve.</li>
+            </ul>
+            <ul class="chips"><li class="cu">Virtual commissioning</li><li>MuJoCo</li><li>Modbus TCP</li><li>IEC 61131-3 ST</li><li>pytest</li></ul>
+          </div>
           <a class="card cardlink" href="https://lakshanandsugumar.github.io/projects/explaindrive/" target="_blank" rel="noopener">
             <div class="top2"><h3>ExplainDrive: Explainable Driving Planner</h3><span class="st">Nov 2026</span></div>
             <p class="lab" style="margin-bottom:8px">Python &middot; Closed-loop simulation</p>
