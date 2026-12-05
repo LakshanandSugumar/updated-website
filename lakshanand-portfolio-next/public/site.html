@@ -311,6 +311,18 @@ p{margin:0 0 14px;max-width:64ch}
             <ul class="chips"><li class="cu">STM32G4</li><li>FOC</li><li>C99</li><li>CAN</li><li>Python</li><li>SIL testing</li></ul>
             <span class="more">Open project page &rarr;</span>
           </a>
+          <a class="card cardlink" href="https://github.com/LakshanandSugumar/esp32s3-can-board" target="_blank" rel="noopener">
+            <div class="top2"><h3>ESP32-S3 CAN Node PCB, Designed as Code</h3><span class="st wip">Prototype</span></div>
+            <p class="lab" style="margin-bottom:8px">KiCad 10 &middot; SKiDL &middot; Freerouting</p>
+            <ul class="ul">
+              <li>A 45 &times; 30 mm two-layer board that puts an ESP32-S3 on a CAN bus for robot joints and sensor nodes, with USB-C for power, flashing and console.</li>
+              <li>The whole flow is scripted: SKiDL schematic with ERC, footprint checks, scripted placement, headless Freerouting autoroute, ground pours and stitching, then KiCad DRC and raytraced renders.</li>
+              <li>CAN through an SN65HVD230 with jumper-selectable 120&nbsp;&Omega; termination and ESD protection; JLCPCB standard-process rules and a BOM with part numbers.</li>
+              <li>Passes ERC and DRC. Not yet fabricated: next is a datasheet pin review, then ordering.</li>
+            </ul>
+            <ul class="chips"><li class="cu">KiCad</li><li>SKiDL</li><li>ESP32-S3</li><li>CAN</li><li>PCB design</li></ul>
+            <span class="more">Open on GitHub &rarr;</span>
+          </a>
           <a class="card cardlink" href="https://lakshanandsugumar.github.io/projects/actuator-fault-isolation/" target="_blank" rel="noopener">
             <div class="top2"><h3>Actuator Fault Isolation Paper</h3><span class="st wip">Paper draft</span></div>
             <p>An IEEE conference paper draft growing out of the FOC testbed. A back-EMF voltage residual isolates encoder faults, and a generalized-momentum observer, trusted only while that residual certifies the encoder, detects collisions and payload changes. Together they separate encoder faults, phase open circuits, collisions and load changes, so the joint can choose the right reaction instead of stopping on every anomaly. Simulation results so far, hardware results to follow.</p>
