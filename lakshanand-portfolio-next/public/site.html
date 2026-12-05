@@ -285,6 +285,18 @@ p{margin:0 0 14px;max-width:64ch}
             <ul class="chips"><li class="cu">JAX</li><li>MuJoCo MJX</li><li>MuJoCo Warp</li><li>CUDA</li><li>PPO</li><li>Python</li></ul>
             <span class="more">Open project page &rarr;</span>
           </a>
+          <div class="card">
+            <div class="top2"><h3>Humanoid Push Recovery: Whole-Body QP and Stepping</h3><span class="st">Nov 2026</span></div>
+            <p class="lab" style="margin-bottom:8px">MuJoCo &middot; Whole-body control &middot; Python</p>
+            <ul class="ul">
+              <li>A 1.5 m, 58 kg, 12-joint torque-controlled biped that stays upright when shoved, in MuJoCo.</li>
+              <li>Whole-body QP every 2 ms over joint accelerations and sole contact forces, with exact floating-base dynamics, friction cones and joint torque limits.</li>
+              <li>Four strategies compared over 512 push episodes: joint-PD baseline, ankle (DCM feedback), ankle + hip, and capture-point stepping with in-flight re-planning.</li>
+              <li>Stepping survives a <strong>50 N&middot;s</strong> push from behind, over 3&times; what the ankles alone take (15 N&middot;s); mean over 8 directions 34.4 vs 20.0 N&middot;s.</li>
+              <li>Robustness study with model mass error, sensing latency, torque lag and sensor noise, to see what hardware would need.</li>
+            </ul>
+            <ul class="chips"><li class="cu">Whole-body QP</li><li>Capture point</li><li>MuJoCo</li><li>Python</li></ul>
+          </div>
           <a class="card cardlink" href="https://lakshanandsugumar.github.io/projects/robot-test-lab/makerspace/" target="_blank" rel="noopener">
             <div class="top2"><h3>Robot Test Lab: a Makerspace for Products and Robots</h3><span class="st wip">Nov 2026 &ndash; now</span></div>
             <p class="lab" style="margin-bottom:8px">MuJoCo &middot; Python &middot; Robot learning</p>
