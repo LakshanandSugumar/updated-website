@@ -361,7 +361,7 @@ p{margin:0 0 14px;max-width:64ch}
               <li>A physics twin of the three-station production cell: parts are free rigid bodies moved by friction-limited belts, force-limited pneumatic cylinders, a vacuum gripper and ray-cast photo-eyes.</li>
               <li>The cell&rsquo;s real PLC program (Structured Text, 10 ms scan) drives the twin over Modbus TCP against the shared 44-signal I/O list, the same way it would drive remote I/O.</li>
               <li>A commissioning suite runs PLC scan and physics in lockstep at ~5&times; real time: production, jams, dual-channel E-stop at three points of the cycle, guard-door access, contactor feedback and comms-loss watchdog. <strong>37 / 37</strong> pass on the current program.</li>
-              <li>Found plant-side issues before any hardware existed, e.g. a stop blade that lifted the part on restart (fixed with a rounded tip) and a pick-and-place axis that must hold on a closed-centre valve.</li>
+              <li>Caught a design issue before any hardware existed: an E-stop mid-place let the pick-and-place X axis spring back while Z was down, a collision. The spec now puts X on a closed-centre valve so it holds position.</li>
             </ul>
             <ul class="chips"><li class="cu">Virtual commissioning</li><li>MuJoCo</li><li>Modbus TCP</li><li>IEC 61131-3 ST</li><li>pytest</li></ul>
           </div>
