@@ -279,7 +279,7 @@ p{margin:0 0 14px;max-width:64ch}
               <li>A 58 kg, 12-joint humanoid learns velocity-commanded walking with 2,048 copies simulated in parallel on one RTX 4070 laptop GPU (Fedora Linux).</li>
               <li>Physics, rewards, the policy network and a PPO trainer I wrote from scratch in JAX run as one compiled GPU program: <strong>700,000</strong> robot control steps per second, 14,000&times; real time.</li>
               <li>Learns to walk forward, backward, turn and sidestep in <strong>7.8 min</strong>, with no falls in any 10 s test. A second seed reproduces the score.</li>
-              <li>Push training: kicks up to 1 m/s every 3 s cut falls under those kicks from ~30% to <strong>1.3%</strong>. A benchmark over 8 push directions (5,120 episodes per policy) shows it <strong>doubles</strong> the largest kick the robot survives, from 0.84 to 1.6 m/s.</li>
+              <li>Push training: kicks up to 1 m/s every 3 s cut falls under those kicks from ~30% to <strong>1.3%</strong>. A benchmark over 8 push directions (5,120 episodes per policy) shows it <strong>doubles</strong> the largest kick the robot survives, from 0.84 to 1.6 m/s (side-by-side video on the project page).</li>
               <li>Found and fixed a crash in the MuJoCo Warp backend (a contact buffer shared by every robot was being reset per robot), making training 2.7&times; faster end to end.</li>
             </ul>
             <ul class="chips"><li class="cu">JAX</li><li>MuJoCo MJX</li><li>MuJoCo Warp</li><li>CUDA</li><li>PPO</li><li>Python</li></ul>
