@@ -272,6 +272,18 @@ p{margin:0 0 14px;max-width:64ch}
         <div class="lab">U3 · Projects</div>
         <h2>Things I&rsquo;ve wired up</h2>
         <div class="grid2">
+          <a class="card cardlink" href="https://lakshanandsugumar.github.io/projects/actuator-cell-twin/" target="_blank" rel="noopener">
+            <div class="top2"><h3>Actuator Cell Twin: Virtual Commissioning of a Joint Assembly Line</h3><span class="st">Dec 2026</span></div>
+            <p class="lab" style="margin-bottom:8px">IEC 61131-3 ST &middot; OPC UA &middot; Functional safety &middot; Python</p>
+            <ul class="ul">
+              <li>Digital twin of a cell that assembles and tests humanoid joint actuators: robot insertion with force-guided press-fits, vision check of bearing and seal, 6-screw torque/angle, end-of-line motor test (ripple, backlash, current, temperature), reject and rework lane.</li>
+              <li>The real Structured Text PLC program (PackML states, part tracking on a rotary dial, MES &ldquo;no record, no release&rdquo;) runs every 10 ms against the plant model and publishes <strong>247 tags over OPC UA</strong> to a web HMI with OEE, first-pass yield and per-serial traceability.</li>
+              <li>Safety: dual-channel E-stops and doors, a zone-aware light curtain, and collaborative speed and separation monitoring with a plausibility check on the robot.</li>
+              <li><strong>52 automated commissioning tests</strong> caught <strong>9 bugs</strong> before hardware, including a stall after 40 parts and vision escapes: an estimated <strong>~45 h</strong> of on-site debugging. 19 s cycle, ~190 joints/h. 3-minute demo video on the project page.</li>
+            </ul>
+            <ul class="chips"><li class="cu">Structured Text</li><li>OPC UA</li><li>PackML</li><li>Safety / SSM</li><li>Machine vision</li><li>pytest</li></ul>
+            <span class="more">Open project page &rarr;</span>
+          </a>
           <a class="card cardlink" href="https://lakshanandsugumar.github.io/projects/gpu-humanoid-walk/" target="_blank" rel="noopener">
             <div class="top2"><h3>GPU Humanoid Walk: 2,048 Robots Learning at Once</h3><span class="st">Dec 2026</span></div>
             <p class="lab" style="margin-bottom:8px">NVIDIA GPU &middot; MuJoCo MJX / Warp &middot; Reinforcement learning</p>
