@@ -348,8 +348,8 @@ p{margin:0 0 14px;max-width:64ch}
             <span class="more">Open on GitHub &rarr;</span>
           </a>
           <a class="card cardlink" href="https://lakshanandsugumar.github.io/projects/actuator-fault-isolation/" target="_blank" rel="noopener">
-            <div class="top2"><h3>Actuator Fault Isolation Paper</h3><span class="st wip">Paper draft</span></div>
-            <p>An IEEE conference paper draft growing out of the FOC testbed. A back-EMF voltage residual isolates encoder faults, and a generalized-momentum observer, trusted only while that residual certifies the encoder, detects collisions and payload changes. Together they separate encoder faults, phase open circuits, collisions and load changes, so the joint can choose the right reaction instead of stopping on every anomaly. Simulation results so far, hardware results to follow.</p>
+            <div class="top2"><h3>Actuator Fault Isolation Paper</h3><span class="st wip">Under review</span></div>
+            <p>An IEEE conference paper draft growing out of the FOC testbed. A back-EMF voltage residual isolates encoder faults, and a generalized-momentum observer, trusted only while that residual certifies the encoder, detects collisions and payload changes. Together they separate encoder faults, phase open circuits, collisions and load changes, so the joint can choose the right reaction instead of stopping on every anomaly. In simulation it isolated 299 of 300 faults; running the real actuator firmware in the loop, it isolated 160 of 160. Now under review; hardware results to follow.</p>
             <ul class="chips"><li class="cu">PMSM</li><li>Fault detection</li><li>Momentum observer</li><li>LaTeX</li></ul>
             <span class="more">Open project page &rarr;</span>
           </a>
@@ -482,7 +482,7 @@ p{margin:0 0 14px;max-width:64ch}
         <p>Short summaries of each paper. Follow a link for the full write-up where one is public.</p>
         <div class="grid2">
           <a class="card cardlink" href="https://lakshanandsugumar.github.io/projects/actuator-fault-isolation/" target="_blank" rel="noopener">
-            <div class="top2"><h3>Fault isolation in robot joint actuators</h3><span class="st wip">Draft &middot; IEEE conf.</span></div>
+            <div class="top2"><h3>Fault isolation in robot joint actuators</h3><span class="st wip">Under review &middot; IEEE conf.</span></div>
             <p>A robot joint should react differently to a frozen encoder, a collision and a new payload, but a following-error check can&rsquo;t tell them apart. Two signals the motor controller already computes have opposite blind spots, and together they name the fault without adding a sensor. In simulation with up to 30% model error, 299 of 300 injected faults were isolated with no false alarms. Hardware validation on my FOC testbed is next.</p>
             <ul class="chips"><li class="cu">PMSM</li><li>Fault detection</li><li>Observers</li><li>Simulation</li></ul>
             <span class="more">Project page and PDF draft &rarr;</span>
