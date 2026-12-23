@@ -297,6 +297,18 @@ p{margin:0 0 14px;max-width:64ch}
             <ul class="chips"><li class="cu">JAX</li><li>MuJoCo MJX</li><li>MuJoCo Warp</li><li>CUDA</li><li>PPO</li><li>Python</li></ul>
             <span class="more">Open project page &rarr;</span>
           </a>
+          <a class="card cardlink" href="https://lakshanandsugumar.github.io/projects/vla-text-commands/" target="_blank" rel="noopener">
+            <div class="top2"><h3>Robot Text Commands: Making a VLA Policy Follow Reworded Commands Safely</h3><span class="st">Dec 2026</span></div>
+            <p class="lab" style="margin-bottom:8px">Vision-language-action models &middot; LLMs &middot; MuJoCo &middot; Python</p>
+            <ul class="ul">
+              <li>Measured how a vision-language-action robot policy (SmolVLA, LIBERO-Goal kitchen, 300 episodes) depends on the exact wording of a command.</li>
+              <li><strong>78%</strong> success with the benchmark sentences, <strong>7%</strong> with the same commands reworded, 0% with terse ones: it recognises ten sentences rather than reading commands.</li>
+              <li>Put a local Qwen3-8B resolver in front of it, on the same 8 GB laptop GPU, that maps a command onto a trained task, with an agree-or-ask rule and a reversing-word check.</li>
+              <li>80 test commands: 68 of 70 valid ones ran the right task, 2 asked to rephrase, <strong>0</strong> made the robot do the wrong thing; all 10 non-tasks were not run. Tuned on that test set, simulation only.</li>
+            </ul>
+            <ul class="chips"><li class="cu">SmolVLA</li><li>LeRobot</li><li>LIBERO</li><li>Ollama</li><li>Python</li></ul>
+            <span class="more">Watch the command demos &rarr;</span>
+          </a>
           <a class="card cardlink" href="https://lakshanandsugumar.github.io/projects/humanoid-balance/" target="_blank" rel="noopener">
             <div class="top2"><h3>Humanoid Push Recovery: Whole-Body QP, Stepping and State Estimation</h3><span class="st">Nov&ndash;Dec 2026</span></div>
             <p class="lab" style="margin-bottom:8px">MuJoCo &middot; Whole-body control &middot; State estimation &middot; Python</p>
